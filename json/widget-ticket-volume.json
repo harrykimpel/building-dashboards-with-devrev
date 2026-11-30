@@ -1,0 +1,193 @@
+{
+  "type": "widget",
+  "created_date": "2026-11-30T11:00:38.906Z",
+  "data_sources": [
+    {
+      "data_view": "don:data:dvrv-us-1:oasis_data_view/200a2e8e-6c73-4907-a886-53f8491b3398",
+      "dimensions": [
+        {
+          "devrev_schema": {
+            "field_type": "timestamp",
+            "data_name": "created_date",
+            "db_name": "created_date",
+            "description": "Timestamp when the object was created",
+            "is_filterable": false,
+            "is_immutable": true,
+            "is_required": true,
+            "is_system": true,
+            "name": "created_date",
+            "oasis": {
+              "name": "created_date"
+            },
+            "origin": "atom",
+            "ui": {
+              "display_name": "Created date",
+              "is_hidden": false,
+              "is_sortable": true,
+              "order": 19,
+              "placeholder": "Add Created date",
+              "unit": "dd MMM yyyy"
+            }
+          },
+          "meerkat_schema": {
+            "sql_expression": "created_date",
+            "timestamp_rollup": "day",
+            "type": "time"
+          },
+          "reference_name": "created_date___timestampRollup__day",
+          "type": "native"
+        }
+      ],
+      "is_system": true,
+      "measures": [
+        {
+          "devrev_schema": {
+            "field_type": "double",
+            "data_name": "id",
+            "db_name": "id",
+            "description": "Globally unique DevRev Object Name (DON)",
+            "is_filterable": false,
+            "is_immutable": true,
+            "is_required": true,
+            "is_system": true,
+            "name": "id",
+            "oasis": {
+              "name": "id"
+            },
+            "origin": "atom",
+            "ui": {
+              "display_name": "ID",
+              "is_hidden": true,
+              "is_sortable": true,
+              "order": 27,
+              "placeholder": "Add ID"
+            }
+          },
+          "meerkat_schema": {
+            "function": {
+              "type": "count"
+            },
+            "sql_expression": "id",
+            "type": "number"
+          },
+          "reference_name": "id___function__count",
+          "type": "native"
+        }
+      ],
+      "reference_name": "ticket",
+      "type": "data_view"
+    }
+  ],
+  "description": "Tickets created per day in the selected date range (7d, 30d, 90d). Click a point for the tickets.",
+  "display_id": "widget-L67cWhaKcv",
+  "id": "don:data:dvrv-us-1:devo/1j1eA4yHRR:widget/L67cWhaKcv",
+  "id_v1": "don:DEV-1j1eA4yHRR:widget:L67cWhaKcv",
+  "layout": [
+    {
+      "position": {
+        "height": 6,
+        "width": 6,
+        "x": 0,
+        "y": 0
+      },
+      "reference_id": "subwidget1"
+    }
+  ],
+  "modified_date": "2026-11-30T11:21:32.748Z",
+  "object_version": 14,
+  "parent_id": {
+    "type": "dashboard",
+    "display_id": "dashboard-XEnqJu0tNF",
+    "id": "don:data:dvrv-us-1:devo/1j1eA4yHRR:dashboard/XEnqJu0tNF",
+    "id_v1": "don:DEV-1j1eA4yHRR:dashboard:XEnqJu0tNF",
+    "is_system": false,
+    "title": "Support Health"
+  },
+  "sub_widgets": [
+    {
+      "query": {
+        "dimension_configs": [
+          {
+            "column_name": "ticket.created_date",
+            "reference_name": "ticket.created_date___timestampRollup__day",
+            "time_granularity": "day",
+            "type": "time_granularity"
+          },
+          {
+            "column_name": "ticket.created_date",
+            "reference_name": "ticket.created_date___timestampRollup__day",
+            "time_granularity": "day",
+            "type": "time_granularity"
+          }
+        ],
+        "dimensions": [
+          "ticket.created_date___timestampRollup__day",
+          "ticket.created_date___timestampRollup__day"
+        ],
+        "measure_configs": [
+          {
+            "aggregation": "count",
+            "column_name": "ticket.id",
+            "reference_name": "ticket.id___function__count",
+            "type": "aggregation"
+          }
+        ],
+        "measures": [
+          "ticket.id___function__count"
+        ],
+        "order_by": [
+          {
+            "direction": "ascending",
+            "reference_name": "ticket.created_date___timestampRollup__day"
+          }
+        ]
+      },
+      "reference_id": "8sjVIFlDxL",
+      "title": "Ticket volume",
+      "visualization": {
+        "line": {
+          "x": [
+            {
+              "drill_throughs": [
+                {
+                  "dashboard": "don:data:dvrv-us-1:devo/1j1eA4yHRR:dashboard/1Xay5RFDfU",
+                  "dashboard_v1": "don:DEV-1j1eA4yHRR:dashboard:1Xay5RFDfU",
+                  "label": "View tickets"
+                }
+              ],
+              "label": "Created date",
+              "reference_name": "ticket.created_date___timestampRollup__day"
+            },
+            {
+              "drill_throughs": [
+                {
+                  "dashboard": "don:data:dvrv-us-1:devo/1j1eA4yHRR:dashboard/1Xay5RFDfU",
+                  "dashboard_v1": "don:DEV-1j1eA4yHRR:dashboard:1Xay5RFDfU",
+                  "label": "View tickets"
+                }
+              ],
+              "label": "Created date",
+              "reference_name": "ticket.created_date___timestampRollup__day"
+            }
+          ],
+          "y": [
+            {
+              "drill_throughs": [
+                {
+                  "dashboard": "don:data:dvrv-us-1:devo/1j1eA4yHRR:dashboard/1Xay5RFDfU",
+                  "dashboard_v1": "don:DEV-1j1eA4yHRR:dashboard:1Xay5RFDfU",
+                  "label": "View tickets"
+                }
+              ],
+              "label": "ID (Count)",
+              "reference_name": "ticket.id___function__count"
+            }
+          ]
+        },
+        "type": "line"
+      }
+    }
+  ],
+  "title": "Ticket volume",
+  "version": "v0"
+}

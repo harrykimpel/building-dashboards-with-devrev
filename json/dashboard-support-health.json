@@ -1,0 +1,106 @@
+{
+  "created_date": "2026-11-30T10:39:22.755Z",
+  "description": "",
+  "display_id": "dashboard-XEnqJu0tNF",
+  "filters": [
+    {
+      "expression": {
+        "operands": [
+          {
+            "condition": {
+              "json_value": null,
+              "key": "ticket.created_date",
+              "operator": "contains",
+              "relative_date_value": {
+                "type": "prev_n_days",
+                "value": 30
+              },
+              "value_type": "relative_date_value"
+            },
+            "type": "condition"
+          }
+        ],
+        "operator": "and"
+      },
+      "reference_id": "dashboard-tab-1"
+    }
+  ],
+  "id": "don:data:dvrv-us-1:devo/1j1eA4yHRR:dashboard/XEnqJu0tNF",
+  "id_v1": "don:DEV-1j1eA4yHRR:dashboard:XEnqJu0tNF",
+  "layout": [
+    {
+      "layout": [
+        {
+          "position": {
+            "height": 6,
+            "width": 7,
+            "x": 0,
+            "y": 0
+          },
+          "reference_id": "8sjVIFlDxL"
+        },
+        {
+          "position": {
+            "height": 6,
+            "width": 5,
+            "x": 7,
+            "y": 0
+          },
+          "reference_id": "nKhLxiC3gR"
+        },
+        {
+          "position": {
+            "height": 6,
+            "width": 12,
+            "x": 0,
+            "y": 6
+          },
+          "reference_id": "widget-432bf915-f0f3-4112-9d85-54cccc97fc45"
+        }
+      ],
+      "reference_id": "dashboard-tab-1"
+    }
+  ],
+  "modified_date": "2026-11-30T11:35:49.17Z",
+  "object_version": 27,
+  "pinned_filters": [
+    {
+      "reference_name": "ticket.created_date"
+    },
+    {
+      "reference_name": "ticket.severity_uenum"
+    },
+    {
+      "reference_name": "ticket.owned_by_ids"
+    }
+  ],
+  "tabs": [
+    {
+      "reference_id": "dashboard-tab-1",
+      "title": "Overview"
+    }
+  ],
+  "timezone": "UTC",
+  "title": "Support Health",
+  "version": "v0",
+  "widgets": [
+    {
+      "reference_id": "8sjVIFlDxL",
+      "id": "don:data:dvrv-us-1:devo/1j1eA4yHRR:widget/L67cWhaKcv",
+      "title": "Ticket volume",
+      "file": "widget-ticket-volume.json"
+    },
+    {
+      "reference_id": "nKhLxiC3gR",
+      "id": "don:data:dvrv-us-1:devo/1j1eA4yHRR:widget/dHRXMXnIy6",
+      "title": "Owner workload distribution",
+      "file": "widget-owner-workload-distribution.json"
+    },
+    {
+      "reference_id": "widget-432bf915-f0f3-4112-9d85-54cccc97fc45",
+      "id": "don:data:dvrv-us-1:devo/1j1eA4yHRR:widget/4C55UFc6uh",
+      "title": "Ticket severity",
+      "file": "widget-ticket-severity.json"
+    }
+  ]
+}
